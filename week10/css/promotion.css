@@ -1,8 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400..700;1,400..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
 
-* {
-    box-sizing: border-box;
-}
+
 
 body {
     background-color: black;
@@ -17,7 +15,8 @@ body {
     gap: 20px;
     justify-content: space-between;
     width: 100%;
-    padding: 20px 10px;
+    padding: 25px 140px;
+    box-sizing: border-box;
 }
 
 .text h3 {
@@ -28,6 +27,28 @@ body {
 
 .footer {
     color: white;
+}
+
+.logo {
+    width: 208px;
+    height: 60px;
+    align-items: center;
+    gap: 30px;
+    display: flex;
+}
+
+.logo img {
+    width: 63.47px;
+    height: 59px;
+}
+
+.logo h3 {
+    width: 123px;
+    height: 60px;
+    font-size: 40px;
+    align-items: center;
+    margin: 0px;
+    font-weight: normal;
 }
 
 .big-box {
@@ -42,6 +63,7 @@ body {
     background-size: cover;
     flex: 1;
     min-height: 800px;
+    background-repeat: no-repeat;
 }
 
 .text-contentt {
@@ -65,6 +87,7 @@ body {
 .text-contentt p {
     font-family: "Lora", serif;
     font-size: 19px;
+    width: 406px;
 }
 
 .text-contentt button {
@@ -229,6 +252,8 @@ body {
     font-family: "Lora", serif;
     font-size: 19px;
     font-weight: normal;
+    width: 815px;
+    margin: auto;
 }
 
 .limited1 {
@@ -322,6 +347,11 @@ body {
 .text-membership h3 {
     font-family: "Bebas Neue", sans-serif;
     font-size: 70px;
+}
+
+.text-membership p {
+    width: 840px;
+    margin: auto;
 }
 
 .spend {
@@ -422,9 +452,58 @@ body {
 
 .menu a {
     color: white;
+    text-decoration: none;
+}
+
+.menu {
+    font-size: 15px;
+}
+
+.logoo {
+    height: 60px;
+    align-items: center;
+    gap: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.logoo img {
+    width: 63.47px;
+    height: 59px;
+}
+
+.logoo h3 {
+    width: 123px;
+    height: 60px;
+    font-size: 40px;
+    align-items: center;
+    margin: 0px;
+    font-weight: normal;
+}
+
+.text4 p {
+    line-height: 33.3px;
+}
+
+.logooo img {
+    width: 62.42px;
+    height: 58.52px;
+}
+
+.footer {
+    height: 470px;
+}
+
+.page4-img {
+    box-sizing: unset;
 }
 
 @media (max-width: 1024px) {
+    .header {
+        padding: 20px 40px;
+        height: 120px;
+    }
+
     .menu {
         display: none;
     }
@@ -432,6 +511,11 @@ body {
     .hamburger {
         display: block;
         padding-right: 20px;
+    }
+
+    .hamburger img {
+        width: 30px;
+        height: 30px;
     }
 
     .big-box {
@@ -445,28 +529,27 @@ body {
 
     .text-contentt {
         padding: 100px 0px;
-        display: flex;
-        flex-direction: column;
         width: 100%;
         text-align: left;
+
+        padding-left: 220px;
+        padding-top: 100px;
+        box-sizing: border-box;
+
+        box-sizing: border-box;
     }
 
     .text-contentt p {
         text-align: left;
-        padding-left: 130px;
     }
 
-    .text-contentt span {
-        padding-right: 570px;
-    }
+
 
     .text-contentt button {
         margin-right: 450px;
     }
 
-    .text-contentt div {
-        margin-right: 440px;
-    }
+
 
     .big-boxx {
         flex-direction: column;
@@ -607,6 +690,62 @@ body {
     .below .specials h3 {
         font-size: 25px;
     }
+
+    .beef .img {
+        width: 559px;
+        height: 746px;
+        margin: auto;
+    }
+
+    .ribeye .img {
+        width: 559px;
+        height: 746px;
+        margin: auto;
+    }
+
+    .lychee .img {
+        width: 559px;
+        height: 746px;
+        margin: auto;
+    }
+
+    .beef .text,
+    .ribeye .text,
+    .lychee .text {
+        padding-top: 0px;
+        padding-bottom: 40px;
+    }
+
+    .text-seasonal p {
+        width: 573px;
+        margin: auto;
+    }
+
+    .ribeye .text p,
+    .lychee .text p {
+        width: 353px;
+        margin: auto;
+    }
+
+    .beef .text h4,
+    .ribeye .text h4,
+    .lychee .text h4 {
+        font-size: 30px;
+    }
+
+    .text-romantic p {
+        width: 570px;
+    }
+
+    .limited1 p,
+    .limited2 p,
+    .limited3 p {
+        font-size: 30px;
+    }
+
+    .text-membership p {
+        width: 570px;
+    }
 }
 
 @media (max-width: 640px) {
@@ -704,5 +843,65 @@ body {
         width: 100%;
         padding: 20px 15px;
         text-align: center;
+    }
+
+    .beef .img {
+        margin: auto;
+        height: 742px;
+    }
+
+    .ribeye .img {
+        margin: auto;
+        height: 742px;
+    }
+
+    .lychee .img {
+        margin: auto;
+        height: 742px;
+    }
+
+    .text {
+        padding-top: 0px;
+        padding-bottom: 0px;
+    }
+
+    .text-romantic p {
+        width: 556px;
+    }
+
+    .limited1 img {
+        width: 516px;
+        height: 655px;
+        padding-top: 70px;
+    }
+
+    .limited2 img {
+        width: 516px;
+        height: 655px;
+    }
+
+    .limited3 img {
+        width: 516px;
+        height: 655px;
+    }
+
+    .limited1 p,
+    .limited2 p,
+    .limited3 p {
+        font-size: 30px;
+    }
+
+    .membership {
+        background-position: center;
+        background-size: cover;
+    }
+
+    .text-membership p {
+        width: 563px;
+    }
+
+    .smalltext {
+        margin-left: 70px;
+        padding-top: 50px;
     }
 }

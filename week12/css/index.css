@@ -1,0 +1,493 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400..700;1,400..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    margin: 0;
+}
+
+.banner1 {
+    max-width: 1496px;
+    box-sizing: border-box;
+    padding: 0px 0px;
+    padding: 25px 140px;
+    align-items: center;
+}
+
+.logo {
+    width: 208px;
+    height: 60px;
+    align-items: center;
+    gap: 30px;
+    display: flex;
+}
+
+.logo img {
+    width: 63.47px;
+    height: 59px;
+}
+
+.logo h3 {
+    width: 123px;
+    height: 60px;
+    font-size: 40px;
+    align-items: center;
+    margin: 0px;
+    font-weight: normal;
+}
+
+.menu {
+    font-size: 15px;
+    color: white;
+}
+
+.big-box .text {
+    padding-left: 160px;
+}
+
+.big-box .text h5 {
+    font-size: 15px;
+    font-weight: normal;
+    margin-top: 120px;
+}
+
+.big-box .text h1 {
+    font-size: 95px;
+    font-weight: normal;
+    margin: 0;
+    margin-bottom: 40px;
+    width: 517px;
+}
+
+.big-box .text p {
+    font-size: 19px;
+    line-height: 33.3px;
+    width: 414px;
+}
+
+.page2 {
+    background-color: white;
+}
+
+.up {
+    text-align: center;
+}
+
+.simple {
+    font-family: "Lora", serif;
+    font-size: 46px;
+    padding-top: 50px;
+    font-style: italic;
+}
+
+.mobile-break {
+    display: none;
+}
+
+.popular p {
+    font-family: "Lora", serif;
+    font-size: 19px;
+    line-height: 33.3px;
+}
+
+.popular h3 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 70px;
+    margin: 0;
+    margin-top: 65px;
+    font-weight: normal;
+}
+
+
+
+.below {
+    padding: 80px 80px;
+    text-align: center;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+.below .dessert .img {
+    background-image: url(../images/dessert.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 330px;
+    width: 292px;
+
+}
+
+
+
+.below .specials .img {
+    background-image: url(../images/chefspecials.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 599px;
+    width: 529px;
+}
+
+.below .seasonal .img {
+    background-image: url(../images/seasonal.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 330px;
+    width: 298px;
+}
+
+button {
+    display: inline-block;
+    padding: 10px 40px;
+    border: 1px solid black;
+    background-color: white;
+    color: black;
+    text-decoration: none;
+    font-size: 15px;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.page3 {
+    color: white;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.food h3 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 30px;
+    font-weight: normal;
+}
+
+
+
+.below .specials h3 {
+    font-size: 56px;
+    font-weight: normal;
+    margin: 0;
+    margin: 20px 0px;
+}
+
+.page3 {
+    width: 100%;
+    position: relative;
+}
+
+
+.page3-img {
+    width: 100%;
+    height: 799px;
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+        url("../images/bg2.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.text3 {
+    color: white;
+    padding-left: 115px;
+    padding-top: 50px;
+    padding-bottom: 200px;
+    position: absolute;
+}
+
+.text3 h4 {
+    font-size: 70px;
+    margin-bottom: 22px;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: normal;
+}
+
+.text3 p {
+    font-size: 19px;
+    line-height: 1.7;
+    font-family: "Lora", serif;
+    width: 536px;
+}
+
+.logoo {
+    height: 60px;
+    align-items: center;
+    gap: 30px;
+    display: flex;
+    justify-content: center;
+    box-sizing: unset;
+}
+
+.logoo img {
+    width: 63.47px;
+    height: 59px;
+}
+
+.logoo h3 {
+    width: 123px;
+    height: 60px;
+    font-size: 40px;
+    align-items: center;
+    margin: 0px;
+    font-weight: normal;
+}
+
+.text4 p {
+    line-height: 33.3px;
+
+}
+
+.logooo img {
+    width: 62.42px;
+    height: 58.52px;
+}
+
+.image span {
+    display: none;
+}
+
+
+
+
+
+@media (max-width: 1024px) {
+    .banner1 {
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        max-width: none;
+        box-sizing: border-box;
+        padding: 20px 40px;
+        background-color: black;
+        height: 120px;
+    }
+
+    .image img {
+        height: 784px;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+        padding-right: 20px;
+    }
+
+    .hamburger img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .image img {
+        display: none;
+    }
+
+    .image span {
+        display: block;
+    }
+
+    .image span img {
+        display: block;
+    }
+
+    .text {
+        padding-top: 0px;
+        padding-bottom: 0px;
+    }
+
+    .text p {
+        margin: 0;
+        width: 414px;
+    }
+
+    .big-box .text h1 {
+        margin-bottom: 25px;
+        width: 517px;
+    }
+
+    .page2 .up .simple {
+        margin-bottom: 0px;
+    }
+
+    .popular h3 {
+        margin-top: 50px;
+    }
+
+    .simple {
+        padding-top: 90px;
+    }
+
+    .popular p {
+        width: 570px;
+        margin: auto;
+        padding-top: 20px;
+        padding-bottom: 30px;
+    }
+
+    button {
+        display: inline-block;
+        padding: 10px 40px;
+        border: 1px solid black;
+        background-color: white;
+        color: black;
+        text-decoration: none;
+        font-size: 15px;
+        letter-spacing: 1px;
+        transition: all 0.3s ease;
+        margin-bottom: 50px;
+    }
+
+    .food h3 {
+        font-size: 30px;
+    }
+
+
+
+
+
+
+
+
+    .big-box {
+        flex-direction: column-reverse;
+    }
+
+    .image {
+        width: 100%;
+    }
+
+    .text {
+        padding-left: 150px;
+        padding-bottom: 80px;
+    }
+
+    .below {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 30px 15px;
+    }
+
+    .below .food {
+        width: 100%;
+        flex: none;
+    }
+
+    .below .food .img {
+        width: 100%;
+        height: 300px;
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .below .specials {
+        order: 1;
+    }
+
+    .below .dessert {
+        order: 2;
+    }
+
+    .below .seasonal {
+        order: 3;
+    }
+
+    .below .dessert .img,
+    .below .specials .img,
+    .below .seasonal .img {
+        height: 644px;
+        width: 100%;
+        margin: 0;
+        background-size: cover;
+        background-position: center;
+    }
+
+
+
+    .below .specials h3 {
+        font-size: 25px;
+    }
+
+    .below {
+        padding: 30px 0px;
+    }
+
+}
+
+@media (max-width: 640px) {
+    .simple p {
+        width: 150px;
+        margin: 0 auto;
+        padding-top: 30px;
+        font-size: 30px;
+        line-height: 1.1;
+        text-align: center;
+    }
+
+    .mobile-break {
+        display: inline;
+    }
+
+    .page3 {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .page3-img {
+        height: 400px;
+    }
+
+    .text3 {
+        position: static;
+        width: 100%;
+        padding: 20px 15px;
+        text-align: center;
+    }
+
+    .image span img {
+        height: 427px;
+    }
+
+    .big-box .text {
+        padding-left: 100px;
+    }
+
+    .popular p {
+        width: 556px;
+        padding-bottom: 70px;
+    }
+
+    .below .dessert .img,
+    .below .specials .img,
+    .below .seasonal .img {
+        height: 587px;
+        width: 100%;
+        background-size: cover;
+        background-position: center;
+    }
+
+    button {
+        margin-bottom: 80px;
+    }
+
+    .text3 p {
+        width: 556px;
+        margin: auto;
+        padding-bottom: 70px;
+    }
+}

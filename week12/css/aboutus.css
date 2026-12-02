@@ -1,0 +1,567 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400..700;1,400..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    background-color: black;
+    margin: 0;
+    color: white;
+}
+
+.big-boxx {
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+.banner1 {
+    max-width: 1496px;
+    padding: 25px 140px;
+    box-sizing: border-box;
+}
+
+.menu {
+    font-size: 15px;
+    color: white;
+}
+
+.big-boxx .image span {
+    display: none;
+}
+
+.footer {
+    color: white;
+}
+
+.logo {
+    width: 208px;
+    height: 60px;
+    align-items: center;
+    gap: 30px;
+    display: flex;
+}
+
+.logo img {
+    width: 63.47px;
+    height: 59px;
+}
+
+.logo h3 {
+    width: 123px;
+    height: 60px;
+    font-size: 40px;
+    align-items: center;
+    margin: 0px;
+    font-weight: normal;
+}
+
+.text {
+    text-align: center;
+    width: 677px;
+    padding-top: 100px;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-left: 0px;
+}
+
+.image {
+    width: 967px;
+}
+
+.image img {
+    object-position: cover;
+}
+
+.text span {
+    font-size: 15px;
+    font-family: "Work Sans", sans-serif;
+    font-weight: normal;
+}
+
+.text h1 {
+    font-size: 95px;
+    font-weight: normal;
+    margin: 0;
+    padding-top: 8px;
+    width: 277px;
+}
+
+.text p {
+    font-size: 16px;
+    font-family: "Lora", serif;
+    padding-top: 10px;
+    width: 406px;
+    letter-spacing: -1.9%;
+    line-height: 150%;
+}
+
+.image img {
+    min-height: 757px;
+    min-width: 830px;
+}
+
+a {
+    color: #A1A1A1;
+    text-decoration: none;
+}
+
+.home a {
+    color: white;
+}
+
+
+.smallbox {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    text-align: center;
+    justify-content: space-between;
+    width: 434px;
+}
+
+.line {
+    width: 84px;
+    background-color: #D6D6D6;
+    height: 1px;
+}
+
+.culinary {
+    background-color: white;
+    color: black;
+}
+
+.culinary h3 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 95px;
+    font-weight: normal;
+    margin: 0;
+    text-align: center;
+    padding: 50px 0px;
+    align-items: center;
+}
+
+.culinary .big-box {
+    gap: 8px;
+}
+
+.culinary p {
+    font-size: 19px;
+    font-family: "Lora", serif;
+    text-align: center;
+    width: 1032px;
+    padding: 20px 0px;
+    padding-bottom: 50px;
+    line-height: 33.3px;
+}
+
+.paragraph {
+    display: flex;
+    justify-content: center;
+}
+
+.commitment .big-box {
+    display: flex;
+}
+
+.card1 {
+    width: 545px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card1 h4 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 70px;
+    font-weight: normal;
+    margin: 0;
+    text-align: center;
+}
+
+.text-commitment {
+    padding: 40px;
+}
+
+.card1 p {
+    font-size: 19px;
+    font-family: "Lora", serif;
+    line-height: 33.3px;
+    width: 370px;
+}
+
+.card2 .img {
+    background-image: url(../images/commitment1.png);
+    background-size: cover;
+    background-position: center;
+    height: 757px;
+    width: 100%;
+}
+
+.card2 {
+    width: 552px;
+}
+
+.card3 .img {
+    background-image: url(../images/commitment2.png);
+    background-size: cover;
+    background-position: center;
+    height: 757px;
+    width: 100%;
+}
+
+.card3 {
+    width: 438px;
+}
+
+.achievements {
+    background-image: url(../images/aboutus.bg2.jpg);
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.text-achievements {
+    text-align: center;
+}
+
+.text-achievements h3 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 70px;
+    font-weight: normal;
+    margin: 0;
+    padding: 120px 0px;
+    padding-bottom: 0px;
+}
+
+.text-achievements p {
+    font-size: 19px;
+    font-family: "Lora", serif;
+    line-height: 33.3px;
+    width: 896px;
+    text-align: center;
+    margin: auto;
+    padding: 40px 0px;
+}
+
+.achievements-box {
+    display: flex;
+    justify-content: space-between;
+    margin: 0px 120px;
+}
+
+.box1,
+.box2,
+.box3 {
+    align-items: center;
+    text-align: center;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 56px;
+    font-weight: normal;
+    text-align: center;
+}
+
+.lines {
+    width: 85px;
+    height: 1px;
+    background-color: #D6D6D6;
+    margin: auto;
+    margin-top: 15px;
+}
+
+.box1 .img,
+.box2 .img,
+.box3 .img {
+    padding: 50px 0px;
+    margin-bottom: 100px;
+}
+
+.num {
+    width: 45px;
+    margin: auto;
+}
+
+.logoo {
+    height: 60px;
+    align-items: center;
+    gap: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.logoo img {
+    width: 63.47px;
+    height: 59px;
+}
+
+.logoo h3 {
+    width: 123px;
+    height: 60px;
+    font-size: 40px;
+    align-items: center;
+    margin: 0px;
+    font-weight: normal;
+}
+
+.text4 p {
+    line-height: 33.3px;
+}
+
+.logooo img {
+    width: 62.42px;
+    height: 58.52px;
+}
+
+@media (max-width: 1024px) {
+
+    .banner1 {
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        max-width: none;
+        box-sizing: border-box;
+        padding: 20px 40px;
+        background-color: black;
+        height: 120px;
+    }
+
+    .big-boxx .image .bg1 {
+        display: none;
+    }
+
+    .big-boxx .image .newbg1 {
+        display: block;
+    }
+
+    .big-boxx {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .image {
+        width: 100%;
+    }
+
+    .image img {
+        width: 100%;
+        min-width: 0;
+        min-height: 0;
+        height: auto;
+        display: block;
+    }
+
+    .text {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 40px;
+    }
+
+    .text h1 {
+        width: 100%;
+    }
+
+    .text p {
+        width: 100%;
+    }
+
+    .line {
+        display: none;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+        padding-right: 20px;
+    }
+
+    .hamburger img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .smallbox {
+        text-align: center;
+        display: block;
+    }
+
+    .big-boxx .text {
+        height: 500px;
+    }
+
+    .big-boxx .text p {
+        width: 570px;
+    }
+
+    .culinary .big-box {
+        gap: 0px;
+    }
+
+    .culinary .big-box img {
+        height: 579px;
+        object-position: center;
+        object-fit: cover;
+        width: 100%;
+    }
+
+    .paragraph p {
+        width: 737px;
+    }
+
+    .card2 {
+        display: none;
+    }
+
+    .card3 {
+        display: none;
+    }
+
+    .card1 {
+        text-align: center;
+        height: 752px;
+        margin: auto;
+    }
+
+    .commitment {
+        background-image:
+            linear-gradient(rgba(0, 0, 0, 0.5),
+                rgba(0, 0, 0, 0.8)),
+            url(../images/commitment1.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .text-commitment p {
+        width: 675px;
+    }
+
+    .text-achievements p {
+        width: 665px;
+    }
+
+    .achievements-box {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 60px;
+    }
+
+    .box1 {
+        width: 442px;
+        padding-bottom: 0;
+        margin: 0;
+    }
+
+    .box2 {
+        width: 410px;
+    }
+
+    .box3 {
+        width: 409px;
+    }
+
+    .lines {
+        width: 115px;
+        margin-top: 60px;
+    }
+}
+
+@media (max-width: 640px) {
+    .newbg1 img {
+        height: 300px;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .big-boxx .text p {
+        width: 504px;
+        line-height: 33.3px;
+        font-size: 19px;
+        letter-spacing: 0;
+    }
+
+    .big-boxx .text {
+        height: 527px;
+    }
+
+    .culinary h3 {
+        padding: 10px 0px;
+        padding-top: 25px;
+    }
+
+    .c2 {
+        display: none;
+    }
+
+    .culinary .big-box img {
+        height: 0px;
+        height: 380px;
+        width: 640px;
+    }
+
+    .paragraph p {
+        width: 556px;
+        padding: 0px;
+
+    }
+
+    .paragraph {
+        height: 260px;
+        padding-bottom: 20px;
+    }
+
+    .commitment {
+        height: 490px;
+    }
+
+    .text-commitment p {
+        width: 518px;
+    }
+
+    .card1 {
+        height: 490px;
+    }
+
+
+    .text-achievements p {
+        width: 533px;
+    }
+
+    .box1 img,
+    .box2 img,
+    .box3 img {
+        height: 224px;
+        width: 224px;
+    }
+
+    .box1 img {
+        width: 241px;
+    }
+
+    .lines {
+        margin-top: 0px;
+        width: 63.03px;
+    }
+
+    .box1 .img,
+    .box2 .img,
+    .box3 .img {
+        padding: 20px 0px;
+    }
+
+    .box1,
+    .box2,
+    .box3 {
+        height: 315px;
+    }
+
+    .achievements-box {
+        gap: 70px;
+        padding: 72px 0px;
+    }
+
+
+}

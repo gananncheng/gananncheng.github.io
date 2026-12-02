@@ -6,7 +6,7 @@
 
 
 body {
-    background-color: black;
+    background-color: white;
     margin: 0;
 }
 
@@ -17,17 +17,8 @@ body {
     gap: 20px;
     justify-content: space-between;
     width: 100%;
-    padding: 20px 10px;
-}
-
-.text h3 {
-    font-family: "Bebas Neue", sans-serif;
-    font-size: 40px;
-    margin: 0px;
-}
-
-.footer {
-    color: white;
+    padding: 25px 140px;
+    background-color: black;
 }
 
 .text {
@@ -42,7 +33,50 @@ body {
     justify-content: center;
     color: white;
     height: 400px;
+    font-size: 15px;
+    padding-top: 0px;
+    font-family: "Work Sans", sans-serif;
 }
+
+.text h3 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 95px;
+    margin: 0px;
+    font-weight: normal;
+}
+
+.footer {
+    color: white;
+}
+
+.logo {
+    width: 208px;
+    height: 60px;
+    align-items: center;
+    gap: 30px;
+    display: flex;
+}
+
+.logo img {
+    width: 63.47px;
+    height: 59px;
+}
+
+.logo h3 {
+    width: 123px;
+    height: 60px;
+    font-size: 40px;
+    align-items: center;
+    margin: 0px;
+    font-weight: normal;
+}
+
+.menu {
+    font-size: 15px;
+    color: white;
+}
+
+
 
 .text h5 {
     font-family: "Work Sans", sans-serif;
@@ -61,10 +95,10 @@ body {
     justify-content: space-between;
     background-color: white;
     padding: 0 40px;
-    height: 600px;
     padding-top: 70px;
-    padding-bottom: 70px;
+    padding-bottom: 100px;
     gap: 25px;
+    height: 600px;
 }
 
 .butter {
@@ -76,6 +110,7 @@ body {
     background-size: cover;
     text-align: right;
     justify-content: flex-end;
+    height: 513px;
 }
 
 .chocolate {
@@ -86,6 +121,7 @@ body {
     flex: 1;
     justify-content: flex-end;
     background-size: cover;
+    height: 513px;
 }
 
 .duck {
@@ -96,18 +132,26 @@ body {
     flex: 1;
     justify-content: flex-end;
     background-size: cover;
+    height: 513px;
 }
 
 .title {
     color: white;
     font-family: "Bebas Neue", sans-serif;
     background: linear-gradient(270deg, rgb(158, 154, 154), transparent);
+    font-size: 30px;
 }
 
 .main-course {
     background-color: white;
     display: flex;
     gap: 100px;
+    margin-top: 50px;
+}
+
+.main-course-img img {
+    height: 964px;
+    width: 700px;
 }
 
 .main-course-text {
@@ -116,22 +160,24 @@ body {
 
 .main-course-text h3 {
     font-family: "Bebas Neue", sans-serif;
-    font-size: 40px;
+    font-size: 95px;
     line-height: 1.5;
     padding-right: 20px;
+    margin: 0;
+    font-weight: normal;
 }
 
 .main-course-text h5 {
     font-family: "Bebas Neue", sans-serif;
     line-height: 1.5;
-    font-size: 20px;
+    font-size: 30px;
     font-weight: normal;
     margin: 0;
 }
 
 .dish {
     border-bottom: 1px solid lightgray;
-    padding: 10px 0;
+    padding: 8px 0;
 }
 
 .dish-text span {
@@ -147,15 +193,22 @@ body {
     align-items: center;
 }
 
+.dish-text h5 {
+    font-size: 30px;
+}
+
 .dish p {
     font-family: Georgia, serif;
-    font-size: 18px;
+    font-size: 19px;
     line-height: 1.6;
     margin: 5px 0 0;
 }
 
 .dessert {
-    background-image: url(../images/biscuit.png);
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.1),
+            rgba(243, 241, 241, 0.1)),
+        url(../images/biscuit.png);
     background-size: cover;
     background-position: center;
     height: 400px;
@@ -164,14 +217,14 @@ body {
 
 .dessert h3 {
     font-family: "Bebas Neue", sans-serif;
-    font-size: 50px;
+    font-size: 95px;
     text-align: center;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding-top: 180px;
+    padding-top: 150px;
     margin: 0;
-
+    font-weight: normal;
 }
 
 .food {
@@ -211,12 +264,12 @@ body {
 
 .food-text h3 {
     font-family: "Bebas Neue", sans-serif;
-    font-size: 16px;
+    font-size: 25px;
     font-weight: normal;
 }
 
 .food-text p {
-    font-size: 12px;
+    font-size: 15px;
     font-family: "Work Sans", sans-serif;
 }
 
@@ -232,13 +285,16 @@ body {
 .croctails h3 {
     font-family: "Bebas Neue", sans-serif;
     margin: 0;
-    font-size: 80px;
+    font-size: 95px;
     padding-top: 200px;
+    font-weight: normal;
 }
 
 .croctails p {
     font-family: "Lora", serif;
     padding-top: 100px;
+    font-size: 19px;
+    width: 503px;
 }
 
 .croctails span {
@@ -251,12 +307,56 @@ body {
     border: 1px solid white;
     background-color: transparent;
     color: white;
-    padding: 15px 20px;
+    padding: 18px 30px;
     margin-top: 40px;
+}
+
+.logoo {
+    height: 60px;
+    align-items: center;
+    gap: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.logoo img {
+    width: 63.47px;
+    height: 59px;
+}
+
+.logoo h3 {
+    width: 123px;
+    height: 60px;
+    font-size: 40px;
+    align-items: center;
+    margin: 0px;
+    font-weight: normal;
+}
+
+.text4 p {
+    line-height: 33.3px;
+}
+
+.logooo img {
+    width: 62.42px;
+    height: 58.52px;
+}
+
+.logoo {
+    box-sizing: unset;
+}
+
+.dish-text {
+    padding-top: 10px;
 }
 
 
 @media (max-width: 1024px) {
+    .header {
+        padding: 20px 40px;
+        height: 120px;
+    }
+
     .menu {
         display: none;
     }
@@ -264,6 +364,11 @@ body {
     .hamburger {
         display: block;
         padding-right: 20px;
+    }
+
+    .hamburger img {
+        width: 30px;
+        height: 30px;
     }
 
     .big-box {
@@ -306,6 +411,8 @@ body {
 
     .main-course-img img {
         width: 100%;
+        object-fit: cover;
+        object-position: center;
     }
 
     .main-course-text {
@@ -369,8 +476,8 @@ body {
     }
 
     .croctails h3 {
-        font-size: 50px;
-        padding-top: 100px;
+        font-size: 95px;
+        padding-top: 150px;
     }
 
     .croctails p {
@@ -426,9 +533,68 @@ body {
     .below .specials h3 {
         font-size: 25px;
     }
+
+    .main-course-text {
+        margin-bottom: 50px;
+        margin-top: 20px;
+    }
+
+    .food1 img,
+    .food2 img,
+    .food3 img,
+    .food4 img {
+        height: 817px;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .about button {
+        margin-bottom: 150px;
+    }
+
+    .food-text h3 {
+        font-family: "Bebas Neue", sans-serif;
+        font-size: 30px;
+        font-weight: normal;
+    }
+
+    .food-text p {
+        font-size: 18px;
+        font-family: "Work Sans", sans-serif;
+    }
+
+    .food {
+        gap: 110px;
+    }
+
+    .croctails p {
+        width: 503px;
+    }
 }
 
 @media (max-width: 640px) {
+    .text {
+        height: 335px;
+    }
+
+    .text h3 {
+        font-size: 84px;
+    }
+
+    .butter,
+    .chocolate,
+    .duck {
+        height: 614px;
+    }
+
+    .menu-items {
+        gap: 60px;
+    }
+
+    .main-course {
+        margin-top: 0px;
+    }
+
     .simple p {
         width: 150px;
         margin: 0 auto;
@@ -469,11 +635,24 @@ body {
     }
 
     .menu-items {
-        padding: 60px 0;
+        padding: 0px 0;
+    }
+
+    .main-course-text {
+        padding: 0px 0px;
+        margin-right: 40px;
     }
 
     .main-course-text h3 {
+        padding-left: 20px;
+        font-size: 84px;
         text-align: center;
+        padding: 0px;
+    }
+
+    .dish p {
+        width: 490px;
+        padding-top: 10px;
     }
 
     .food1,
@@ -498,4 +677,58 @@ body {
     .main-course-text h3 {
         margin-top: 0px;
     }
+
+    .dish {
+        border-bottom: 1px solid lightgray;
+        padding: 30px 0;
+    }
+
+    .main-course {
+        margin-bottom: 120px;
+    }
+
+    .dessert {
+        height: 339px;
+    }
+
+    .dessert h3 {
+        font-size: 84px;
+        padding-top: 120px;
+    }
+
+    .food1 img,
+    .food2 img,
+    .food3 img,
+    .food4 img {
+        height: 796px;
+        object-fit: cover;
+        object-position: center;
+        width: 556px;
+        margin: 0 auto;
+    }
+
+    .food-text {
+        width: 556px;
+        margin: auto;
+    }
+
+    .croctails h3 {
+        width: 308px;
+        font-size: 84px;
+    }
+
+    .croctails {
+        padding-left: 0px;
+        padding-left: 60px;
+    }
+
+    .croctails p {
+        width: 412px;
+        line-height: 33.3px;
+    }
+
+    .text {
+        margin-bottom: 90px;
+    }
+
 }

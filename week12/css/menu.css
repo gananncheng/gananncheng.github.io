@@ -1,0 +1,734 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400..700;1,400..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: white;
+    margin: 0;
+}
+
+.header {
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    width: 100%;
+    padding: 25px 140px;
+    background-color: black;
+}
+
+.text {
+    background: linear-gradient(270deg, rgb(158, 154, 154), transparent);
+    background-image: url(../images/bgg1.png);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    height: 400px;
+    font-size: 15px;
+    padding-top: 0px;
+    font-family: "Work Sans", sans-serif;
+}
+
+.text h3 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 95px;
+    margin: 0px;
+    font-weight: normal;
+}
+
+.footer {
+    color: white;
+}
+
+.logo {
+    width: 208px;
+    height: 60px;
+    align-items: center;
+    gap: 30px;
+    display: flex;
+}
+
+.logo img {
+    width: 63.47px;
+    height: 59px;
+}
+
+.logo h3 {
+    width: 123px;
+    height: 60px;
+    font-size: 40px;
+    align-items: center;
+    margin: 0px;
+    font-weight: normal;
+}
+
+.menu {
+    font-size: 15px;
+    color: white;
+}
+
+
+
+.text h5 {
+    font-family: "Work Sans", sans-serif;
+    font-size: 25px;
+    color: white;
+}
+
+.text p {
+    font-family: "Bebas Neue", sans-serif;
+    color: white;
+    font-size: 50px;
+}
+
+.menu-items {
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    padding: 0 40px;
+    padding-top: 70px;
+    padding-bottom: 100px;
+    gap: 25px;
+    height: 600px;
+}
+
+.butter {
+    background-image: url(../images/lobster.png);
+    width: 30%;
+    display: flex;
+    align-items: end;
+    flex: 1;
+    background-size: cover;
+    text-align: right;
+    justify-content: flex-end;
+    height: 513px;
+}
+
+.chocolate {
+    background-image: url(../images/chocolate.png);
+    width: 30%;
+    align-items: end;
+    display: flex;
+    flex: 1;
+    justify-content: flex-end;
+    background-size: cover;
+    height: 513px;
+}
+
+.duck {
+    background-image: url(../images/duck.png);
+    width: 30%;
+    align-items: end;
+    display: flex;
+    flex: 1;
+    justify-content: flex-end;
+    background-size: cover;
+    height: 513px;
+}
+
+.title {
+    color: white;
+    font-family: "Bebas Neue", sans-serif;
+    background: linear-gradient(270deg, rgb(158, 154, 154), transparent);
+    font-size: 30px;
+}
+
+.main-course {
+    background-color: white;
+    display: flex;
+    gap: 100px;
+    margin-top: 50px;
+}
+
+.main-course-img img {
+    height: 964px;
+    width: 700px;
+}
+
+.main-course-text {
+    margin-right: 80px;
+}
+
+.main-course-text h3 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 95px;
+    line-height: 1.5;
+    padding-right: 20px;
+    margin: 0;
+    font-weight: normal;
+}
+
+.main-course-text h5 {
+    font-family: "Bebas Neue", sans-serif;
+    line-height: 1.5;
+    font-size: 30px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.dish {
+    border-bottom: 1px solid lightgray;
+    padding: 8px 0;
+}
+
+.dish-text span {
+    font-size: 14px;
+    letter-spacing: 2px;
+    font-family: "Work Sans", sans-serif;
+
+}
+
+.dish-text {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dish-text h5 {
+    font-size: 30px;
+}
+
+.dish p {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    line-height: 1.6;
+    margin: 5px 0 0;
+}
+
+.dessert {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.1),
+            rgba(243, 241, 241, 0.1)),
+        url(../images/biscuit.png);
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    color: white;
+}
+
+.dessert h3 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 95px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 150px;
+    margin: 0;
+    font-weight: normal;
+}
+
+.food {
+    display: flex;
+    width: 100%;
+    margin: 0;
+    gap: 25px;
+    background-color: white;
+    justify-content: center;
+}
+
+.food1 img,
+.food2 img,
+.food3 img,
+.food4 img {
+    width: 100%;
+    height: 350px;
+}
+
+.food1,
+.food3 {
+    margin-top: 70px;
+}
+
+.food2,
+.food4 {
+    margin-top: 100px;
+    margin-bottom: 70px;
+}
+
+.food-text {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: space-between;
+}
+
+.food-text h3 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 25px;
+    font-weight: normal;
+}
+
+.food-text p {
+    font-size: 15px;
+    font-family: "Work Sans", sans-serif;
+}
+
+.croctails {
+    background-image: url(../images/croctails.png);
+    background-position: center;
+    height: 1000px;
+    color: white;
+    padding-left: 250px;
+    margin: 0;
+}
+
+.croctails h3 {
+    font-family: "Bebas Neue", sans-serif;
+    margin: 0;
+    font-size: 95px;
+    padding-top: 200px;
+    font-weight: normal;
+}
+
+.croctails p {
+    font-family: "Lora", serif;
+    padding-top: 100px;
+    font-size: 19px;
+    width: 503px;
+}
+
+.croctails span {
+    border-bottom: 1px solid white;
+    padding-bottom: 70px;
+    font-family: "Work Sans", sans-serif;
+}
+
+.about button {
+    border: 1px solid white;
+    background-color: transparent;
+    color: white;
+    padding: 18px 30px;
+    margin-top: 40px;
+}
+
+.logoo {
+    height: 60px;
+    align-items: center;
+    gap: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.logoo img {
+    width: 63.47px;
+    height: 59px;
+}
+
+.logoo h3 {
+    width: 123px;
+    height: 60px;
+    font-size: 40px;
+    align-items: center;
+    margin: 0px;
+    font-weight: normal;
+}
+
+.text4 p {
+    line-height: 33.3px;
+}
+
+.logooo img {
+    width: 62.42px;
+    height: 58.52px;
+}
+
+.logoo {
+    box-sizing: unset;
+}
+
+.dish-text {
+    padding-top: 10px;
+}
+
+
+@media (max-width: 1024px) {
+    .header {
+        padding: 20px 40px;
+        height: 120px;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+        padding-right: 20px;
+    }
+
+    .hamburger img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .big-box {
+        flex-direction: column-reverse;
+    }
+
+    .image {
+        width: 100%;
+        height: 100%;
+    }
+
+    .menu-items {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        padding: 30px 50px;
+        gap: 40px;
+        padding-top: 65px;
+
+    }
+
+    .butter,
+    .chocolate,
+    .duck {
+        width: 100%;
+        height: 750px;
+        flex: none;
+        background-position: center;
+    }
+
+    .main-course {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .main-course-img {
+        width: 100%;
+    }
+
+    .main-course-img img {
+        width: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .main-course-text {
+        padding: 0 40px;
+        margin-left: 50px;
+    }
+
+    .food {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        padding: 80px 65px;
+        gap: 35px;
+    }
+
+    .food1,
+    .food2,
+    .food3,
+    .food4 {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        margin: 0;
+    }
+
+    .food1 img,
+    .food2 img,
+    .food3 img,
+    .food4 img {
+        width: 100%;
+        height: 500px;
+        object-fit: cover;
+
+    }
+
+    .food1,
+    .food3 {
+        flex-direction: column-reverse;
+    }
+
+    .food-text {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .food-text h3 {
+        font-size: 14px;
+        margin: 5px 0;
+    }
+
+    .food-text p {
+        font-size: 11px;
+        margin: 5px 0;
+    }
+
+    .croctails {
+        height: auto;
+        min-height: 600px;
+        padding-left: 100px;
+    }
+
+    .croctails h3 {
+        font-size: 95px;
+        padding-top: 150px;
+    }
+
+    .croctails p {
+        padding-top: 100px;
+    }
+
+    .text {
+        padding-left: 0px;
+        padding-bottom: 0px;
+    }
+
+    .below {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 30px 15px;
+    }
+
+    .below .food {
+        width: 100%;
+        flex: none;
+    }
+
+    .below .food .img {
+        width: 100%;
+        height: 300px;
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .below .specials {
+        order: 1;
+    }
+
+    .below .dessert {
+        order: 2;
+    }
+
+    .below .seasonal {
+        order: 3;
+    }
+
+    .below .specials .img {
+        height: 300px;
+        ;
+
+        width: 100%;
+    }
+
+    .below .specials h3 {
+        font-size: 25px;
+    }
+
+    .main-course-text {
+        margin-bottom: 50px;
+        margin-top: 20px;
+    }
+
+    .food1 img,
+    .food2 img,
+    .food3 img,
+    .food4 img {
+        height: 817px;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .about button {
+        margin-bottom: 150px;
+    }
+
+    .food-text h3 {
+        font-family: "Bebas Neue", sans-serif;
+        font-size: 30px;
+        font-weight: normal;
+    }
+
+    .food-text p {
+        font-size: 18px;
+        font-family: "Work Sans", sans-serif;
+    }
+
+    .food {
+        gap: 110px;
+    }
+
+    .croctails p {
+        width: 503px;
+    }
+}
+
+@media (max-width: 640px) {
+    .text {
+        height: 335px;
+    }
+
+    .text h3 {
+        font-size: 84px;
+    }
+
+    .butter,
+    .chocolate,
+    .duck {
+        height: 614px;
+    }
+
+    .menu-items {
+        gap: 60px;
+    }
+
+    .main-course {
+        margin-top: 0px;
+    }
+
+    .simple p {
+        width: 150px;
+        margin: 0 auto;
+        padding-top: 30px;
+        font-size: 30px;
+        line-height: 1.1;
+        text-align: center;
+    }
+
+    .mobile-break {
+        display: inline;
+    }
+
+    .page3 {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .page3-img {
+        height: 220px;
+    }
+
+    .text3 {
+        position: static;
+        width: 100%;
+        padding: 20px 15px;
+        text-align: center;
+    }
+
+    .main-course-img img {
+        display: none;
+    }
+
+    .butter,
+    .chocolate,
+    .duck {
+        justify-content: center;
+    }
+
+    .menu-items {
+        padding: 0px 0;
+    }
+
+    .main-course-text {
+        padding: 0px 0px;
+        margin-right: 40px;
+    }
+
+    .main-course-text h3 {
+        padding-left: 20px;
+        font-size: 84px;
+        text-align: center;
+        padding: 0px;
+    }
+
+    .dish p {
+        width: 490px;
+        padding-top: 10px;
+    }
+
+    .food1,
+    .food3 {
+        flex-direction: column;
+        width: 100%;
+        margin: 0;
+    }
+
+    .food2,
+    .food4 {
+        flex-direction: column-reverse;
+        width: 100%;
+        margin: 0;
+    }
+
+    .food {
+        padding: 2px 0px;
+        padding: 40px 20px;
+    }
+
+    .main-course-text h3 {
+        margin-top: 0px;
+    }
+
+    .dish {
+        border-bottom: 1px solid lightgray;
+        padding: 30px 0;
+    }
+
+    .main-course {
+        margin-bottom: 120px;
+    }
+
+    .dessert {
+        height: 339px;
+    }
+
+    .dessert h3 {
+        font-size: 84px;
+        padding-top: 120px;
+    }
+
+    .food1 img,
+    .food2 img,
+    .food3 img,
+    .food4 img {
+        height: 796px;
+        object-fit: cover;
+        object-position: center;
+        width: 556px;
+        margin: 0 auto;
+    }
+
+    .food-text {
+        width: 556px;
+        margin: auto;
+    }
+
+    .croctails h3 {
+        width: 308px;
+        font-size: 84px;
+    }
+
+    .croctails {
+        padding-left: 0px;
+        padding-left: 60px;
+    }
+
+    .croctails p {
+        width: 412px;
+        line-height: 33.3px;
+    }
+
+    .text {
+        margin-bottom: 90px;
+    }
+
+}

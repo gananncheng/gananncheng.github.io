@@ -16,17 +16,43 @@ body {
     align-items: center;
     gap: 20px;
     justify-content: space-between;
+    padding: 20px 140px;
+    max-width: 1496px;
     width: 100%;
-    padding: 20px 10px;
+}
+
+.logo {
+    gap: 30px;
 }
 
 .header-text {
     background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(../images/cart1.png);
-    padding-top: 500px;
+    padding-top: 420px;
     color: white;
     text-align: center;
     font-family: "Work Sans", sans-serif;
     background-size: cover;
+}
+
+.your-order {
+    display: none;
+}
+
+.smallbox {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    text-align: center;
+    justify-content: center;
+    margin: auto;
+}
+
+
+
+.line {
+    width: 84px;
+    background-color: #D6D6D6;
+    height: 1px;
 }
 
 .header-text h3 {
@@ -41,6 +67,29 @@ body {
     font-family: "Bebas Neue", sans-serif;
     font-size: 40px;
     margin: 0px;
+}
+
+.logo img {
+    width: 63.47px;
+    height: 59px;
+}
+
+.logo h3 {
+    width: 123px;
+    height: 60px;
+    font-size: 40px;
+    align-items: center;
+    margin: 0px;
+    font-weight: normal;
+}
+
+.menu {
+    font-size: 15px;
+    color: white;
+}
+
+a {
+    text-decoration: none;
 }
 
 .footer {
@@ -64,22 +113,23 @@ body {
 
 .text-choose {
     font-family: "Work Sans", sans-serif;
-    font-size: 12px;
+    font-size: 17px;
 }
 
 .text-choose h4 {
     font-family: "Bebas Neue", sans-serif;
-    font-size: 24px;
+    font-size: 31px;
+    font-weight: normal;
 }
 
 .text-choose span {
     font-family: "Lora", serif;
-    font-size: 16px;
+    font-size: 19px;
 }
 
 .viewcart {
     border: 1px solid;
-    padding: 14px 28px;
+    padding: 16px 48px;
 }
 
 .signatures {
@@ -136,6 +186,7 @@ body {
     font-size: 35px;
     margin: 0;
     padding-top: 20px;
+    font-weight: normal;
 }
 
 .content-text p {
@@ -303,6 +354,10 @@ input[type=number]::-webkit-outer-spin-button {
     display: block;
 }
 
+.housefavourite {
+    background-color: white;
+}
+
 .house-content-text {
     width: 50%;
     background-color: black;
@@ -319,7 +374,8 @@ input[type=number]::-webkit-outer-spin-button {
     margin: 0;
     font-family: "Bebas Neue", sans-serif;
     padding-top: 10px;
-    font-size: 35px;
+    font-size: 50px;
+    font-weight: normal;
 }
 
 .house-content-text p {
@@ -406,11 +462,15 @@ input[type=number]::-webkit-outer-spin-button {
 .content-text2 h4 {
     font-family: "Bebas Neue", sans-serif;
     font-size: 35px;
+    font-weight: normal;
+    margin: 0;
 }
 
 .content-text2 p {
     font-family: "Lora", serif;
-    font-size: 15px;
+    font-size: 17px;
+    margin: 0;
+    margin: 20px auto;
 }
 
 .signatures2 .big-boxxxx {
@@ -502,10 +562,7 @@ input[type=number]::-webkit-outer-spin-button {
     margin-top: auto;
 }
 
-.content-text2 p {
-    padding-top: 15px;
-    font-size: 20px;
-}
+
 
 .signatures2 .text {
     padding-left: 148px;
@@ -547,8 +604,7 @@ input[type=number]::-webkit-outer-spin-button {
 
 .review-text h3 {
     font-family: "Bebas Neue", sans-serif;
-    font-size: 28px;
-    font-weight: 2px;
+    font-size: 31px;
     font-weight: normal;
 }
 
@@ -570,11 +626,79 @@ input[type=number]::-webkit-outer-spin-button {
 a {
     color: white;
     cursor: pointer;
-    text-decoration: underline;
+    text-decoration: none;
 }
+
+.logoo {
+    height: 60px;
+    align-items: center;
+    gap: 30px;
+    display: flex;
+    justify-content: center;
+    box-sizing: unset;
+}
+
+.logoo img {
+    width: 63.47px;
+    height: 59px;
+}
+
+.logoo h3 {
+    width: 123px;
+    height: 60px;
+    font-size: 40px;
+    align-items: center;
+    margin: 0px;
+    font-weight: normal;
+}
+
+.text4 p {
+    line-height: 33.3px;
+}
+
+.logooo img {
+    width: 62.42px;
+    height: 58.52px;
+}
+
+.footer {
+    height: 470px;
+}
+
+
 
 @media screen and (max-width: 1024px) {
 
+    .header {
+        padding: 20px 40px;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .hamburger img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .header-text span {
+        display: none;
+    }
+
+    .your-order {
+        display: block;
+
+    }
+
+    .header-text h3 {
+        font-size: 65px;
+    }
+
+    .header-text {
+        height: 528px;
+        padding-top: 220px;
+    }
 
     .signatures .text {
         padding-left: 5%;
@@ -597,7 +721,7 @@ a {
 
     .signatures .img img {
         width: 100%;
-        height: 230px;
+        height: 377px;
         object-fit: cover;
     }
 
@@ -655,8 +779,10 @@ a {
         gap: 30px;
     }
 
-
-
+    .signatures .text {
+        padding-top: 80px;
+        padding-bottom: 40px;
+    }
 
     .signatures2 .big-boxxxx {
         display: flex;
@@ -675,7 +801,7 @@ a {
 
     .signatures2 .img img {
         width: 100%;
-        height: 230px;
+        height: 377px;
         object-fit: cover;
     }
 
@@ -762,9 +888,32 @@ a {
         font-size: 25px;
     }
 
+    .text-content {
+        padding-left: 100px;
+    }
 }
 
 @media screen and (max-width: 640px) {
+    .header {
+        position: static;
+    }
+
+    .header-text {
+        height: 431px;
+        padding-top: 150px;
+    }
+
+    .text-choose {
+        padding-top: 50px;
+    }
+
+    .viewcart {
+        margin-bottom: 180px;
+        margin-top: 20px;
+    }
+
+
+
     .text-content {
         display: flex;
         flex-direction: column;
@@ -934,6 +1083,11 @@ a {
         width: 100%;
         padding: 20px 15px;
         text-align: center;
+    }
+
+    .signatures2 .text {
+        padding-left: 40px;
+        padding-bottom: 20px;
     }
 }
 

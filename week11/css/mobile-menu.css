@@ -1,25 +1,15 @@
-header {
-    background-color: #333;
-    color: white;
-    padding: 20px;
-    display: flex;
-    justify-content: space-between;
-}
-
 .logo {
     font-size: 25px;
 }
 
-.menu-toggle {
-    font-size: 30px;
+#menu-toggle {
+    font-size: 40px;
     cursor: pointer;
-    display: none;
     z-index: 1001;
 }
 
 .menu {
-    display: flex;
-    gap: 10px;
+    gap: 20px;
 }
 
 .menu-item a {
@@ -34,7 +24,7 @@ header {
 }
 
 /* Mobile styles */
-@media (max-width: 768px) {
+@media (max-width: 1024px) {
     .menu-toggle {
         display: block;
     }
@@ -56,6 +46,8 @@ header {
         transition: all 0.3s ease;
         /* make smooth transition */
         z-index: 1000;
+        gap: 20px;
+        display: flex;
     }
 
     .menu.active {
@@ -70,5 +62,14 @@ header {
 
     .menu-item a {
         font-size: 28px;
+    }
+
+    .hamburger {
+        z-index: 1010;
+        display: block;
+        padding-right: 20px;
+        position: fixed;
+        right: 20px;
+        width: 30px;
     }
 }
