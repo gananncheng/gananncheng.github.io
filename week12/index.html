@@ -7,27 +7,29 @@
     <title>Romaliya</title>
     <link rel="stylesheet" href="css/headerfooter.css">
     <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/mobile-menu.css">
+
 </head>
 
 <body>
-    <div class="banner1">
+    <header class="banner1">
         <div class="logo">
             <div><img src="images/romaliyalogo.png" alt="romaliyalogo" width="45"></div>
             <h3>ROMALIYA</h3>
         </div>
-        <div class="menu">
-            <div class="menu-item">Home</div>
-            <div class="menu-item">Menu</div>
-            <div class="menu-item">Order</div>
-            <div class="menu-item">Promotion</div>
-            <div class="menu-item">About Us</div>
-            <div class="menu-item">Our Restaurant</div>
+        <div class="menu" id="mobile-menu">
+            <div class="menu-item"><a href="index.html">Home</a></div>
+            <div class="menu-item"><a href="menu.html">Menu</a></div>
+            <div class="menu-item"><a href="order.html">Order</a></div>
+            <div class="menu-item"><a href="promotion.html">Promotion</a></div>
+            <div class="menu-item"><a href="aboutus.html">About Us</a></div>
+            <div class="menu-item"><a href="restaurant.html">Our Restaurant</a></div>
             <img src="images/order.png" alt="order">
         </div>
-        <div class="hamburger">
+        <div class="hamburger" id="menu-toggle">
             <img src="images/hamburger.png" alt="hamburger" width="15">
         </div>
-    </div>
+    </header>
     <div class="big-box">
         <div class="text">
             <h5>WELCOME TO OUR DELICIOUS CORNER</h5>
@@ -100,13 +102,10 @@
                 <div><img src="images/iglogo.png" alt="ig" width="35"></div>
                 <div><img src="images/youtubelogo.png" alt="yt" width="35"></div>
             </div>
-
-
-
         </div>
     </div>
 
-
+    <script src="js/menu.js"></script>
 </body>
 
 </html>

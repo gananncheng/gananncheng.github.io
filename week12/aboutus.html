@@ -7,6 +7,7 @@
     <title>About us</title>
     <link rel="stylesheet" href="css/headerfooter.css">
     <link rel="stylesheet" href="css/aboutus.css">
+    <link rel="stylesheet" href="css/mobile-menu.css">
 </head>
 
 <body>
@@ -15,16 +16,16 @@
             <div><img src="images/romaliyalogo.png" alt="romaliyalogo" width="100%"></div>
             <h3>ROMALIYA</h3>
         </div>
-        <div class="menu">
-            <div class="home"><a href="index.html">Home</a></div>
-            <div class="menu"><a href="menu.html">Menu</a></div>
-            <div class="order"><a href="order.html">Order</a></div>
-            <div class="promotion"><a href="promotion.html">Promotion</a></div>
-            <div class="aboutus"><a href="aboutus.html">About Us</a></div>
-            <div class="ourrestaurant"><a href="restaurant.html">Our Restaurant</a></div>
+        <div class="menu" id="mobile-menu">
+            <div class="menu-item"><a href="index.html">Home</a></div>
+            <div class="menu-item"><a href="menu.html">Menu</a></div>
+            <div class="menu-item"><a href="order.html">Order</a></div>
+            <div class="menu-item"><a href="promotion.html">Promotion</a></div>
+            <div class="menu-item"><a href="aboutus.html">About Us</a></div>
+            <div class="menu-item"><a href="restaurant.html">Our Restaurant</a></div>
             <img src="images/order.png" alt="order">
         </div>
-        <div class="hamburger">
+        <div class="hamburger" id="menu-toggle">
             <img src="images/hamburger.png" alt="hamburger" width="15">
         </div>
     </div>
@@ -129,6 +130,7 @@
             </div>
         </div>
     </div>
+    <script src="js/menu.js"></script>
 </body>
 
 </html>
